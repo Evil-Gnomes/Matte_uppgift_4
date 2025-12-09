@@ -1,0 +1,15 @@
+C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\obj\Debug\net8.0\Matte_Uppgift4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\obj\Debug\net8.0\Matte_Uppgift4.AssemblyInfoInputs.cache
+C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\obj\Debug\net8.0\Matte_Uppgift4.AssemblyInfo.cs
+C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\obj\Debug\net8.0\Matte_Uppgift4.csproj.CoreCompileInputs.cache
+C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\obj\Debug\net8.0\Matte_Uppgift4.sourcelink.json
+C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\bin\Debug\net8.0\Matte_Uppgift4.exe
+C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\bin\Debug\net8.0\Matte_Uppgift4.deps.json
+C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\bin\Debug\net8.0\Matte_Uppgift4.runtimeconfig.json
+C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\bin\Debug\net8.0\Matte_Uppgift4.dll
+C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\bin\Debug\net8.0\Matte_Uppgift4.pdb
+C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\obj\Debug\net8.0\Matte_Uppgift4.dll
+C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\obj\Debug\net8.0\refint\Matte_Uppgift4.dll
+C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\obj\Debug\net8.0\Matte_Uppgift4.pdb
+C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\obj\Debug\net8.0\Matte_Uppgift4.genruntimeconfig.cache
+C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\obj\Debug\net8.0\ref\Matte_Uppgift4.dll

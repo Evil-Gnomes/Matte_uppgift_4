@@ -1,0 +1,75 @@
+﻿using System.Diagnostics;
+using System.Drawing;
+using System.Numerics;
+using System.Runtime.CompilerServices;
+
+namespace Matte_Uppgift4
+{
+    internal class Program
+    {
+        public static double DegToRad(int degree)
+        {
+            return degree * Math.PI / 180;
+        }
+
+        private static double[,] rectangleCorners = { {1,1,-1,-1 },{1,-1,1,-1 } };
+        private static double rotation;
+         
+        public static double[,] CalculateRotation(double[,] array,int degree)
+        {
+            rotation = DegToRad(degree);
+            double[,] rotMatrix = { {-Math.Cos(rotation),Math.Sin(rotation) }, {-Math.Sin(rotation),-Math.Cos(rotation) } };
+            double[,] newMatrix = new double[4,2];
+
+            //Utför multiplikation av 2 matriser
+            for(int i = 0; i < 2; i++)
+            {
+                Debug.WriteLine(i +"i");
+                for (int j = 0; j < 4; j++)
+                {
+                    Debug.WriteLine(j + "j");
+                    for (int z = 0; z < 2; z++)
+                    {
+                        Debug.WriteLine(z + "z");
+                        newMatrix[j,i] += rotMatrix[i,z] * array[z,j];
+                    }
+                }
+            }
+
+            return newMatrix;
+
+        }
+
+        public static string WriteArray(double[,] array)
+        {
+            string line="";
+            int row = 0;
+            for (int i = 0; i < 2; i++)
+            {
+                Debug.WriteLine(i);
+                for (int z = 0; z < 4; z++)
+                {
+                    Debug.WriteLine(z);
+                    line += "{" + array[i, z] + "}";
+                }
+                line += "\n";
+            }
+            return line;
+        }
+         
+        public static void Main(string[] args)
+        {
+
+            Console.WriteLine("Rectangle Corners: \n" + WriteArray(rectangleCorners));
+            Console.WriteLine("");
+            Console.WriteLine("After rotating rectangle by 30 degrees: \n" + WriteArray(CalculateRotation(rectangleCorners, 30)));
+            
+            
+
+           
+            Console.WriteLine();
+        }
+        
+        
+    }
+}

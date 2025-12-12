@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Matte_Uppgift4")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7843d39a604c89f5b15c0289b596d2f12d76ec20")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+248f2f80f51f7a5d77dc819445dc1ceac1116845")]
 [assembly: System.Reflection.AssemblyProductAttribute("Matte_Uppgift4")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Matte_Uppgift4")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -18,6 +18,7 @@ namespace Matte_Uppgift4
         public static double[,] CalculateRotation(double[,] array,int degree)
         {
             rotation = DegToRad(degree);
+            //MonoGames  angle is clockwise, hence the negative values in the rotation matrix
             double[,] rotMatrix = { {-Math.Cos(rotation),Math.Sin(rotation) }, {-Math.Sin(rotation),-Math.Cos(rotation) } };
             double[,] newMatrix = new double[4,2];
 
@@ -28,10 +29,12 @@ namespace Matte_Uppgift4
                 for (int j = 0; j < 4; j++)
                 {
                     Debug.WriteLine(j + "j");
-                    for (int z = 0; z < 2; z++)
+                    for (int z = 0; z < 2;z++)
                     {
+            
                         Debug.WriteLine(z + "z");
                         newMatrix[j,i] += rotMatrix[i,z] * array[z,j];
+                      
                     }
                 }
             }
@@ -44,10 +47,10 @@ namespace Matte_Uppgift4
         {
             string line="";
             int row = 0;
-            for (int i = 0; i < 2; i++)
+            for (int i = 0; i < 4; i++)
             {
                 Debug.WriteLine(i);
-                for (int z = 0; z < 4; z++)
+                for (int z = 0; z < 2; z++)
                 {
                     Debug.WriteLine(z);
                     line += "{" + array[i, z] + "}";

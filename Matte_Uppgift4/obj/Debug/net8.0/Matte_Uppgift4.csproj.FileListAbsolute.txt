@@ -13,3 +13,6 @@ C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\obj\Debug\net8.0\refint\
 C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\obj\Debug\net8.0\Matte_Uppgift4.pdb
 C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\obj\Debug\net8.0\Matte_Uppgift4.genruntimeconfig.cache
 C:\Users\chaya\source\repos\PlatformGame\Matte_Uppgift4\obj\Debug\net8.0\ref\Matte_Uppgift4.dll
+C:\Users\chaya\OneDrive\Dokument\GitHub\Matte_uppgift_4\Matte_Uppgift4\obj\Debug\net8.0\Matte_Uppgift4.dll
+C:\Users\chaya\OneDrive\Dokument\GitHub\Matte_uppgift_4\Matte_Uppgift4\obj\Debug\net8.0\refint\Matte_Uppgift4.dll
+C:\Users\chaya\OneDrive\Dokument\GitHub\Matte_uppgift_4\Matte_Uppgift4\obj\Debug\net8.0\Matte_Uppgift4.pdb
